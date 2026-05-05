@@ -1,6 +1,6 @@
 # American Dream — Interactive Sales Deck
 
-Live demo: [your-live-url.vercel.app](https://your-live-url.vercel.app)
+Live demo: [american-dream-deck.vercel.app](https://american-dream-deck-red.vercel.app)
 
 ---
 
